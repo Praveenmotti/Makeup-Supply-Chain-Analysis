@@ -57,6 +57,8 @@ Makeup-Supply-Chain-Analysis/
 
 ## Dashboard
 The Power BI dashboard presents key performance indicators and visualizations for revenue, product categories, suppliers, locations, shipping carriers, transportation modes, and inspection status.
+The interactive Power BI dashboard provides insights into revenue, product performance, supplier performance, shipping operations, and product quality.
+![Power BI Dashboard](Makeup-Supply-Chain-Analysis/Makeup_Supply.png/Screenshot%202026-12-18%20161036.png)
 
 ## Project Limitations
 This analysis uses a dataset containing 100 records. The findings are descriptive and should not be treated as proof of causal relationships or as definitive conclusions about the wider supply chain industry.
